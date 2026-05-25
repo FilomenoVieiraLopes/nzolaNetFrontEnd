@@ -1,0 +1,223 @@
+    <!-- Main Content Canvas -->
+    <main class="w-full">
+        <!-- Top Sticky Header -->
+        <header
+            class="sticky top-0 z-30 bg-surface dark:bg-slate-900/80 backdrop-blur-xl border-b border-outline-variant px-gutter h-20 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <button class="lg:hidden p-2 rounded-full hover:bg-surface-container-high dark:bg-slate-700">
+                    <span class="material-symbols-outlined" data-icon="menu">menu</span>
+                </button>
+                <h1 class="font-h2 text-h2 font-bold tracking-tight text-on-surface dark:text-white">Edit Profile</h1>
+            </div>
+            <div class="flex items-center gap-stack-md">
+                <button
+                    class="hidden md:block font-label-md text-secondary dark:text-slate-400 dark:text-slate-500 hover:text-primary px-4 py-2 transition-colors">Cancel</button>
+                <button
+                    class="bg-primary text-on-primary font-label-md px-6 py-2.5 rounded-full shadow-lg hover:shadow-primary/20 scale-100 active:scale-95 transition-all ease-out-expo">
+                    Save Changes
+                </button>
+            </div>
+        </header>
+        <!-- Form Content -->
+        <div class="max-w-[800px] mx-auto px-gutter py-stack-lg space-y-stack-lg">
+            <!-- Visual Branding Section -->
+            <section class="relative">
+                <!-- Cover Photo -->
+                <div
+                    class="relative group h-64 w-full bg-surface-container-highest dark:bg-slate-700 rounded-2xl overflow-hidden shadow-sm">
+                    <img class="w-full h-full object-cover"
+                        data-alt="A wide panoramic digital art piece showing abstract fluid gradients of deep blues and soft whites. The composition is clean and modern, reflecting a premium executive workspace aesthetic with soft ambient lighting and high-contrast color depths."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6bGWrkmeM-vgUPYeHAwnnM3bQNODm7BkBEeutLzTaGGKZUee70Ex6RTiIypCI8UVhmoJAbmB5vs4vAf08r-qYhLmCJMwSVCerwWpeIKfYCtAlL6s_M1rgbsOtpAOLez5qOAKLddouJJQ4h1q4ZH06yhJamjW29U2vY1c20Vvs177goWsPMV_GMNULlN_uzPIwWba97S9QwmR6TqyINCmwZFsxPuCO3Seo4Gs7b0FxGsNUQZemZ6IfhLPwD6PvYoUqJ4CO1aEFXKY" />
+                    <div
+                        class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100 cursor-pointer">
+                        <div
+                            class="bg-white dark:bg-slate-800/90 backdrop-blur-md px-4 py-2 rounded-full flex items-center gap-2 text-on-surface dark:text-white font-label-md">
+                            <span class="material-symbols-outlined text-[20px]"
+                                data-icon="photo_camera">photo_camera</span>
+                            Change Cover
+                        </div>
+                    </div>
+                </div>
+                <!-- Avatar Circle -->
+                <div class="absolute -bottom-16 left-8 group">
+                    <div
+                        class="relative w-32 h-32 rounded-full border-4 border-background overflow-hidden bg-surface-container dark:bg-slate-800 shadow-xl">
+                        <img class="w-full h-full object-cover"
+                            data-alt="A professional studio portrait of a confident man in a dark tailored suit. The lighting is high-key and sophisticated, casting soft shadows against a minimal grey background. The image has a sharp, high-end commercial aesthetic consistent with premium networking platforms."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV4NB9khYpPF7T7M9YptrKq1z6ewEVTrKLR_q6Uuq0zJ_LSuM88_WCcrwVeK3cErecu18RiImoYOQ2MlPcUvtdRmgqudE79QKsA2ihLkbKLzq3JOhebJ5CvkdJjvLXLqymkoEnh_slQFdW9gDl4Fd4SkS_6E95Rvzk50jNPD906d41cWZLP0a_hyMHnrSqCLR3bkQBG8H_94bz0wbHb8NltVNpdj6tApKz5PFuNH4UriPCA6NZi5IU9BQKRnKsHIBYZlAa-aJ93Hg" />
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity cursor-pointer">
+                            <span class="material-symbols-outlined text-white" data-icon="edit">edit</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Spacer for Avatar -->
+            <div class="h-16"></div>
+            <!-- Form Fields Bento Grid -->
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+                <!-- Full Name -->
+                <div class="space-y-2">
+                    <label class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 px-1">Full
+                        Name</label>
+                    <input
+                        class="w-full bg-surface-container-lowest dark:bg-slate-800 border border-outline-variant rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none text-body-md"
+                        type="text" value="Alexander Nzola" />
+                </div>
+                <!-- Professional Headline -->
+                <div class="space-y-2">
+                    <label class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 px-1">Professional
+                        Headline</label>
+                    <input
+                        class="w-full bg-surface-container-lowest dark:bg-slate-800 border border-outline-variant rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none text-body-md"
+                        placeholder="e.g. Digital Architect" type="text" />
+                </div>
+                <!-- Bio - Full Width -->
+                <div class="space-y-2 md:col-span-2">
+                    <label class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 px-1">Bio</label>
+                    <textarea
+                        class="w-full bg-surface-container-lowest dark:bg-slate-800 border border-outline-variant rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none text-body-md resize-none"
+                        rows="4">Crafting digital experiences at the intersection of architecture and interaction. Focused on building the next generation of premium networking infrastructure.</textarea>
+                    <p class="text-right text-label-sm text-outline px-1">142 / 200 characters</p>
+                </div>
+                <!-- Website URL -->
+                <div class="space-y-2">
+                    <label class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 px-1">Website
+                        URL</label>
+                    <div class="relative">
+                        <span
+                            class="absolute left-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline text-[20px]"
+                            data-icon="link">link</span>
+                        <input
+                            class="w-full bg-surface-container-lowest dark:bg-slate-800 border border-outline-variant rounded-xl pl-11 pr-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none text-body-md"
+                            placeholder="https://nzola.net" type="url" />
+                    </div>
+                </div>
+                <!-- Location -->
+                <div class="space-y-2">
+                    <label class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 px-1">Location</label>
+                    <div class="relative">
+                        <span
+                            class="absolute left-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline text-[20px]"
+                            data-icon="location_on">location_on</span>
+                        <input
+                            class="w-full bg-surface-container-lowest dark:bg-slate-800 border border-outline-variant rounded-xl pl-11 pr-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none text-body-md"
+                            type="text" value="San Francisco, CA" />
+                    </div>
+                </div>
+            </section>
+            <!-- Subtle Divider -->
+            <hr class="border-outline-variant" />
+            <!-- Social Links Section -->
+            <section class="space-y-stack-md">
+                <div class="flex items-center justify-between">
+                    <h2 class="font-h2 text-h2 font-bold text-on-surface dark:text-white">Social Links</h2>
+                    <span
+                        class="text-label-sm bg-secondary-container dark:bg-slate-700/50 text-on-secondary-container px-3 py-1 rounded-full">Publicly
+                        visible</span>
+                </div>
+                <div class="space-y-4">
+                    <!-- LinkedIn -->
+                    <div
+                        class="flex items-center gap-4 bg-surface-container-low dark:bg-slate-800 p-4 rounded-2xl border border-transparent hover:border-outline-variant transition-all">
+                        <div class="w-10 h-10 flex items-center justify-center bg-white dark:bg-slate-800 rounded-lg shadow-sm">
+                            <span class="material-symbols-outlined text-primary" data-icon="account_circle"
+                                style="font-variation-settings: 'FILL' 1;">account_circle</span>
+                        </div>
+                        <div class="flex-1">
+                            <label class="block text-label-sm text-outline">LinkedIn
+                                Profile</label>
+                            <input
+                                class="w-full bg-transparent border-none p-0 focus:ring-0 text-body-md font-medium text-on-surface dark:text-white"
+                                type="text" value="linkedin.com/in/anzola" />
+                        </div>
+                    </div>
+                    <!-- Twitter/X -->
+                    <div
+                        class="flex items-center gap-4 bg-surface-container-low dark:bg-slate-800 p-4 rounded-2xl border border-transparent hover:border-outline-variant transition-all">
+                        <div class="w-10 h-10 flex items-center justify-center bg-white dark:bg-slate-800 rounded-lg shadow-sm">
+                            <span class="material-symbols-outlined text-on-surface dark:text-white" data-icon="close">close</span>
+                        </div>
+                        <div class="flex-1">
+                            <label class="block text-label-sm text-outline">Twitter /
+                                X</label>
+                            <input
+                                class="w-full bg-transparent border-none p-0 focus:ring-0 text-body-md font-medium text-on-surface dark:text-white"
+                                placeholder="@username" type="text" />
+                        </div>
+                    </div>
+                    <!-- Dribbble -->
+                    <div
+                        class="flex items-center gap-4 bg-surface-container-low dark:bg-slate-800 p-4 rounded-2xl border border-transparent hover:border-outline-variant transition-all">
+                        <div class="w-10 h-10 flex items-center justify-center bg-white dark:bg-slate-800 rounded-lg shadow-sm">
+                            <span class="material-symbols-outlined text-error" data-icon="palette"
+                                style="font-variation-settings: 'FILL' 1;">palette</span>
+                        </div>
+                        <div class="flex-1">
+                            <label class="block text-label-sm text-outline">Dribbble
+                                Portfolio</label>
+                            <input
+                                class="w-full bg-transparent border-none p-0 focus:ring-0 text-body-md font-medium text-on-surface dark:text-white"
+                                placeholder="dribbble.com/username" type="text" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Danger Zone Section -->
+            <section class="pt-stack-lg">
+                <div
+                    class="bg-error-container/20 border border-error/10 p-6 rounded-2xl flex items-center justify-between">
+                    <div>
+                        <h3 class="font-label-md text-error font-bold">Privacy Controls</h3>
+                        <p class="text-label-sm text-on-surface-variant dark:text-slate-300">Manage your account
+                            visibility and data preferences.</p>
+                    </div>
+                    <button
+                        class="text-error font-label-md px-4 py-2 hover:bg-error/5 rounded-lg transition-colors">Deactivate
+                        Profile</button>
+                </div>
+            </section>
+        </div>
+        <!-- Footer Anchor -->
+        <footer class="w-full py-stack-lg bg-surface-container-low dark:bg-slate-800 border-t border-outline-variant mt-stack-lg">
+            <div
+                class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-stack-md items-center">
+                <div class="space-y-2">
+                    <div class="text-h2 font-display font-bold text-on-surface dark:text-white">NzolaNet</div>
+                    <p class="text-label-sm text-on-secondary-container">© 2024 NzolaNet. Digital
+                        Craftsmanship.</p>
+                </div>
+                <div class="flex flex-wrap gap-x-6 gap-y-2 justify-start md:justify-end">
+                    <a class="text-label-sm text-on-secondary-container hover:text-primary hover:underline underline-offset-4 transition-all"
+                        href="#">Privacy Policy</a>
+                    <a class="text-label-sm text-on-secondary-container hover:text-primary hover:underline underline-offset-4 transition-all"
+                        href="#">Terms of Service</a>
+                    <a class="text-label-sm text-on-secondary-container hover:text-primary hover:underline underline-offset-4 transition-all"
+                        href="#">Help Center</a>
+                    <a class="text-label-sm text-on-secondary-container hover:text-primary hover:underline underline-offset-4 transition-all"
+                        href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <!-- Mobile Navigation Anchor -->
+    <nav
+        class="md:hidden fixed bottom-0 left-0 right-0 bg-surface dark:bg-slate-900/80 backdrop-blur-xl border-t border-outline-variant flex justify-around items-center h-16 z-50">
+        <button class="flex flex-col items-center text-on-surface-variant dark:text-slate-300">
+            <span class="material-symbols-outlined" data-icon="home">home</span>
+            <span class="text-[10px] font-medium">Home</span>
+        </button>
+        <button class="flex flex-col items-center text-on-surface-variant dark:text-slate-300">
+            <span class="material-symbols-outlined" data-icon="search">search</span>
+            <span class="text-[10px] font-medium">Explore</span>
+        </button>
+        <button class="flex flex-col items-center text-primary">
+            <span class="material-symbols-outlined" data-icon="person"
+                style="font-variation-settings: 'FILL' 1;">person</span>
+            <span class="text-[10px] font-medium">Profile</span>
+        </button>
+        <button class="flex flex-col items-center text-on-surface-variant dark:text-slate-300">
+            <span class="material-symbols-outlined" data-icon="settings">settings</span>
+            <span class="text-[10px] font-medium">Settings</span>
+        </button>
+    </nav>
